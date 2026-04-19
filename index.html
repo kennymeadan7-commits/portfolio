@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MEADAN Kenny — Développeur Web | Création de sites et applications web sur mesure">
+  <title>MEADAN Kenny — Développeur Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">K.M.</a>
+    <nav class="nav">
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-intro">Développeur Web</p>
+        <h1>
+          <span class="hero-firstname">Kenny</span>
+          <span class="hero-lastname">MEADAN</span>
+        </h1>
+        <p class="hero-tagline">Je conçois et développe des expériences web performantes et sur mesure.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-grid"></div>
+        <div class="hero-code">&lt;code&gt;</div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>À propos</h2>
+        <div class="about-text">
+          <p>Passionné par le développement web et les technologies modernes, je transforme vos idées en solutions numériques efficaces.</p>
+          <p>Spécialisé dans la création de sites vitrines, d'applications web et d'interfaces utilisateur intuitives, je m'engage à livrer un code propre, maintenable et optimisé.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon">◆</span>
+          <h3>Frontend</h3>
+          <p>HTML5, CSS3, JavaScript, React, Responsive Design</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">◆</span>
+          <h3>Backend</h3>
+          <p>Node.js, APIs REST, bases de données</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">◆</span>
+          <h3>Outils</h3>
+          <p>Git, Figma, VS Code, méthodologies Agile</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Projets</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-image">
+            <img src="https://picsum.photos/seed/web1/600/400" alt="Projet e-commerce">
+          </div>
+          <div class="project-info">
+            <h3>Site E-commerce</h3>
+            <p>Plateforme de vente en ligne avec catalogue, panier et paiement.</p>
+            <div class="project-tags">HTML · CSS · JavaScript</div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image">
+            <img src="https://picsum.photos/seed/web2/600/400" alt="Application web">
+          </div>
+          <div class="project-info">
+            <h3>Application Web</h3>
+            <p>Interface de gestion moderne et réactive.</p>
+            <div class="project-tags">React · Node.js</div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image">
+            <img src="https://picsum.photos/seed/web3/600/400" alt="Portfolio">
+          </div>
+          <div class="project-info">
+            <h3>Portfolio</h3>
+            <p>Site vitrine personnel avec design sur mesure.</p>
+            <div class="project-tags">HTML · CSS · JS</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p class="contact-intro">Un projet en tête ? Discutons-en.</p>
+      <div class="contact-links">
+        <a href="mailto:kenny.meadan@email.com" class="contact-link">
+          <span class="contact-label">Email</span>
+          kenny.meadan@email.com
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">LinkedIn</span>
+          /in/kenny-meadan
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">GitHub</span>
+          github.com/kenny-meadan
+        </a>
+        <a href="https://wa.me/33600000000" target="_blank" rel="noopener" class="contact-link contact-link-whatsapp">
+          <span class="contact-label">WhatsApp</span>
+          +33 6 00 00 00 00
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 MEADAN Kenny — Développeur Web</p>
+  </footer>
+
+  <a href="https://wa.me/33600000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
